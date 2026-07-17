@@ -1,0 +1,19 @@
+.PHONY: check reset cert-manager rancher keycloak verify diagnostics delete install
+check:
+	./scripts/00-prerequisites.sh
+reset:
+	./scripts/01-reset-minikube.sh
+cert-manager:
+	./scripts/02-install-cert-manager.sh
+rancher:
+	./scripts/03-install-rancher.sh
+keycloak:
+	./scripts/04-install-keycloak.sh
+verify:
+	./scripts/05-verify.sh
+diagnostics:
+	./scripts/06-diagnostics.sh
+delete:
+	./scripts/99-delete-all.sh
+install:
+	./scripts/install-all.sh
